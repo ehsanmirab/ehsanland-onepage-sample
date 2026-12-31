@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نمونه داخلی دفتر EhsanLand | سایت تک‌صفحه‌ای</title>
+<meta name="description" content="نمونه‌کار داخلی دفتر EhsanLand برای سایت تک‌صفحه‌ای با چهار بخش و فرم تماس؛ پروژه مشتری نیست.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f7f5ef;color:#1d2a32;line-height:1.9}
+.sample{background:#123c3c;color:#fff;text-align:center;padding:10px 16px;font-weight:bold}
+header{position:sticky;top:0;background:rgba(255,255,255,.95);border-bottom:1px solid #ddd;padding:14px 6%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:bold;font-size:20px;color:#0f5c5c}nav a{color:#1d2a32;text-decoration:none;margin:0 10px}
+section{padding:70px 6%;max-width:1150px;margin:auto}.hero{text-align:center;padding-top:90px}
+.hero h1{font-size:42px;line-height:1.4;margin:10px 0}.hero p{font-size:19px;color:#52616a}
+.btn{display:inline-block;background:#e76f51;color:#fff;padding:12px 28px;border-radius:30px;text-decoration:none;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:18px;padding:26px;box-shadow:0 8px 30px rgba(0,0,0,.07)}
+.card h3{color:#0f5c5c}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.step{background:#e9f2f1;border-radius:16px;padding:20px}.num{font-size:28px;font-weight:bold;color:#e76f51}
+form{background:#fff;border-radius:20px;padding:30px;box-shadow:0 8px 30px rgba(0,0,0,.07)}
+label{display:block;margin-top:14px;font-weight:bold}input,textarea{width:100%;padding:12px;border:1px solid #ccd6da;border-radius:10px;font-family:inherit}
+button{margin-top:20px;background:#0f5c5c;color:#fff;border:0;padding:13px 34px;border-radius:30px;font-family:inherit;font-size:16px;cursor:pointer}
+.note{color:#6b7a82;font-size:14px}footer{background:#123c3c;color:#fff;text-align:center;padding:28px}
+@media(max-width:640px){.hero h1{font-size:30px}nav{display:none}section{padding:45px 5%}}
+</style>
+</head>
+<body>
+<div class="sample">نمونه‌کار داخلی دفتر EhsanLand — پروژهٔ مشتری نیست</div>
+<header><div class="logo">دفتر EhsanLand</div><nav><a href="#home">خانه</a><a href="#services">خدمات</a><a href="#process">روند کار</a><a href="#contact">تماس</a></nav></header>
+
+<section class="hero" id="home">
+<h1>سایت تک‌صفحه‌ای، ساده و آمادهٔ معرفی کسب‌وکار شما</h1>
+<p>این صفحه نمونهٔ داخلی دفتر EhsanLand است و دقیقاً همان دامنهٔ خدمت را نشان می‌دهد: چهار بخش، نمایش موبایل و فرم تماس.</p>
+<a class="btn" href="#contact">درخواست مشاوره</a>
+</section>
+
+<section id="services"><h2>خدمات</h2><div class="grid">
+<div class="card"><h3>سایت تک‌صفحه‌ای</h3><p>معرفی کسب‌وکار با قالب آماده، تا چهار بخش و متن ارسالی شما.</p></div>
+<div class="card"><h3>فروشگاه ووکامرس</h3><p>ساخت یا تکمیل فروشگاه با صفحات اصلی، محصول و تسویه‌حساب.</p></div>
+<div class="card"><h3>رفع اشکال پرداخت</h3><p>بررسی مسیر خرید و اصلاح اعتبارسنجی کدپستی و شماره موبایل.</p></div>
+</div></section>
+
+<section id="process"><h2>روند انجام کار</h2><div class="steps">
+<div class="step"><div class="num">۱</div><p>دریافت متن، لوگو و سبک موردنظر شما</p></div>
+<div class="step"><div class="num">۲</div><p>ساخت چهار بخش و تنظیم فرم تماس</p></div>
+<div class="step"><div class="num">۳</div><p>بررسی نمایش موبایل و سئوی پایه</p></div>
+<div class="step"><div class="num">۴</div><p>تحویل و یک دور اصلاح در دامنهٔ توافق</p></div>
+</div></section>
+
+<section id="contact"><h2>تماس با ما</h2>
+<form onsubmit="event.preventDefault();document.getElementById('ok').textContent='این فرم نمایشی است و اطلاعاتی ارسال یا ذخیره نمی‌شود.'">
+<label>نام و نام خانوادگی</label><input required placeholder="نام شما">
+<label>شماره موبایل</label><input required inputmode="tel" placeholder="09xxxxxxxxx">
+<label>پیام شما</label><textarea rows="4" placeholder="درباره پروژه‌تان بنویسید"></textarea>
+<button type="submit">ارسال پیام</button>
+<p class="note" id="ok">فرم تماس نمایشی نمونهٔ داخلی است؛ در نسخهٔ مشتری به ایمیل یا پیام‌رسان صاحب سایت وصل می‌شود.</p>
+</form></section>
+
+<footer>نمونه‌کار داخلی دفتر EhsanLand — اطلاعات و متن این صفحه نمونه است و پروژهٔ مشتری نیست.</footer>
+</body></html>
